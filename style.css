@@ -1,0 +1,307 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+li {
+    list-style: none;
+
+}
+
+header {
+    padding: 15px 35px;
+    background-color: #454B55;
+
+}
+
+.contanier {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin: 0 auto;
+}
+
+
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: white;
+
+
+}
+
+.navlist {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    font-weight: 500;
+    text-transform: capitalize;
+    color: white;
+
+}
+
+
+button {
+    padding: 9px 14px;
+    border: none;
+    background-color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    color: black;
+    transition: .4s ease;
+}
+
+button:last-child {
+    background-color: black;
+    color: white;
+
+}
+
+.login {
+    background-color: white;
+
+}
+
+.login:hover {
+    background-color: #8F939A;
+}
+
+.register:hover {
+    background-color: rgb(0, 0, 0);
+}
+
+     /* <!-- Explore section --> */
+
+
+.hero-section {
+    height: 100vh;
+    background-image: url(https://images.unsplash.com/photo-1552083375-1447ce886485?q=80&w=870&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D); 
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+   display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+     
+  
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    inset:0;
+    background:rgba(0,0,0,0.45);
+}
+
+.over{
+    position:relative;
+    color:white;
+    width:70%;
+}
+
+.over{
+    margin-bottom: 20px;
+}
+
+.over p{
+    margin-bottom: 30px;
+     line-height:1.6;
+}
+
+.over h1{
+    color: black;
+    background: none;
+
+}
+
+.explore-btn{
+    padding:12px 35px;
+    background:transparent;
+    border:2px solid white;
+    color:white;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+    /* cards section */
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 80px 40px;
+    flex-wrap: wrap;
+}
+
+.card-contant{
+    padding: 20px;
+}
+
+.rating{
+    color: goldenrod;
+    margin-bottom: 15px;
+}
+
+.rating span{
+    color: black;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width: 120%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 80px 40px;
+    flex-wrap: wrap;
+}
+
+.rating{
+    color: goldenrod;
+    margin-bottom: 15px;
+}
+
+.rating span{
+    color: black;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width: 120%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 80px 40px;
+    flex-wrap: wrap;
+}
+
+.rating{
+    color: goldenrod;
+    margin-bottom: 15px;
+}
+
+.rating span{
+    color: black;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width: 120%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 80px 40px;
+    flex-wrap: wrap;
+}
+
+.rating{
+    color: goldenrod;
+    margin-bottom: 15px;
+}
+
+.rating span{
+    color: black;
+}
+
+.card{
+    width:280px;
+    background:white;
+    border-radius:15px;
+    overflow:hidden;
+    box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+.card img{
+    width: 120%;
+    height: 200px;
+    object-fit: cover;
+}
+
+
+/* footer section */
+
+
+footer{
+    text-align:center;
+    padding:50px 20px;
+}
+
+.social-icons{
+    margin-bottom:15px;
+}
+
+.social-icons i{
+   
+    margin:0 10px;
+    cursor:pointer;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
